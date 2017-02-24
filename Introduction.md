@@ -29,6 +29,6 @@ Welcome to the Personal-Improvement wiki!
 > 
 > _**注：在线课程视频资源皆来自网易云课堂。**_
 
-2. 实践项目
-> * Web实验性静态网页
+2.  实践项目
+> * Web课程相关实验性静态Web
 > * 用C语言写Win窗口
