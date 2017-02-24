@@ -1,6 +1,6 @@
 Welcome to the Personal-Improvement wiki!
 
-# 介绍
+## 介绍
 
 > 开启**个人PROJECT企划**的想法始于2016年12月9日。
 
@@ -8,7 +8,7 @@ Welcome to the Personal-Improvement wiki!
 
 企划仅在寒暑假开展。
 
-# 组成
+## 组成
 > 内容包括两个方面。
 
 1. 自主学习
@@ -19,7 +19,7 @@ Welcome to the Personal-Improvement wiki!
 
    类似课设，写点东西出来。
 
-# 年历
+## 年历
 ### 2017年寒假
 1. 自主学习
 
