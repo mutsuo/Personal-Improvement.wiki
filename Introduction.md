@@ -31,6 +31,6 @@ Welcome to the Personal-Improvement wiki!
 
 2. 实践项目
 
-Web课程相关实验性静态Web
+课程相关实验性静态Web
 
 用C语言写Win窗口
